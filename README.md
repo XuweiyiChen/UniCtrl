@@ -1,3 +1,5 @@
+
+
 # UniCtrl
 
 [![Paper](https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv&logoColor=b31b1b)](https://arxiv.org/abs/2403.02332)
@@ -82,7 +84,7 @@ We provide a Gradio Demo to demonstrate our method with UI.
 ```
 python app.py
 ```
-Alternatively, you can try the online demo hosted on Hugging Face: [[demo link]](https://huggingface.co/).
+Alternatively, you can try the online demo hosted on Hugging Face: [[demo link]](https://huggingface.co/spaces/Xuweiyi/UniCtrl).
 
 ## Citation :fountain_pen: 
 
@@ -104,4 +106,3 @@ Alternatively, you can try the online demo hosted on Hugging Face: [[demo link]]
 This project is distributed under the MIT License. See `LICENSE` for more information.
 
 The example code is built upon [AnimateDiff](https://github.com/guoyww/AnimateDiff) and [FreeInit](https://github.com/TianxingWu/FreeInit). Thanks to the team for their impressive work!
-
